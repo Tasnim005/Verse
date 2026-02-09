@@ -1,0 +1,84 @@
+/* base.css */
+/* Typography & Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Inter",
+    -apple-system,
+    sans-serif;
+}
+
+:root {
+  --bg-color: #fff;
+  --sidebar-bg: #f7f7f7;
+  --text-main: #1a1a1a;
+  --text-muted: #666666;
+   --accent: #023047;
+
+  --border: #eeeeee;
+  --modal-overlay: rgba(0, 0, 0, 0.4);
+
+  --saffron: #ffb703;
+  --watermelon: #e83151ff;
+  --icy-blue: #add9f4ff;
+  --emerald: #16c172ff;
+}
+
+body {
+  position: relative;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+h2{
+    font-size: 1.8rem;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  transition: all 0.2s ease;
+  border-radius: 0.5rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+input {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+input:focus {
+  outline: none;
+  border: 1px solid var(--emerald);
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+textarea {
+  width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  border-radius: 0.5rem;
+  resize: none;
+}
+
+textarea:focus {
+  min-height: 200px;
+  outline: none;
+  border: 1px solid var(--emerald);
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+ul {
+  list-style: none;
+}

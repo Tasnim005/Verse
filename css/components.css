@@ -1,0 +1,238 @@
+/* components.css */
+#category-list, .sub-category-list {
+    list-style: none;
+}
+
+.category-row {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.category-row:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.folder-icon {
+    margin-right: 10px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.category-name {
+    font-size: 1rem;
+    color: #000;
+}
+
+.rename-btn{
+    margin-left: auto;
+}
+
+#add-category-btn{
+    background: var(--accent);
+    color: #fff;
+    padding: 1rem;
+    width: 100%;
+}
+
+/* Card Aesthetics */
+.content-card {
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.content-card:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.content-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-main);
+    margin-bottom: 1.2rem;
+}
+
+.content-card .content-attribution {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--accent);
+}
+
+.content-actions{
+    margin-top: 1rem;
+}
+
+
+/* login */
+.login-container {
+    max-width: 400px;
+    margin: 8% auto;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.login-container h1 {
+    margin-bottom: 1rem;
+}
+
+.login-container p {
+    margin-bottom: 2rem;
+    color: #000;
+}
+
+.login-container label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    margin-top: 0.25rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login-container button {
+    margin-top: 2rem;
+    width: 100%;
+    padding: 0.75rem;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.error-msg {
+    color: var(--watermelon);
+    margin-top: 1rem;
+}
+
+
+/* Modal */
+#modal-overlay{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-box{
+    width: 50%;
+    background: var(--accent);
+    color: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.modal-header{
+    display: flex;
+    justify-content: space-between;
+}
+
+#close-modal,
+#close-category-picker{
+    color: var(--watermelon);
+    font-size: 2rem;
+}
+
+.modal-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.modal-body textarea{
+    width: 100%;
+    min-height: 200px;
+}
+
+.primary-btn{
+    width: 100%;
+    background: var(--saffron);
+    color: #fff;
+    padding: 1rem;
+}
+
+/* CATEGORY PICKER MODAL */
+#category-picker-modal{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#category-picker-modal .modal-content{
+    background: var(--accent);
+    color: #fff;
+    width: 40%;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+#category-picker-list li{
+    background: #fff;
+    color: var(--saffron);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+#create-category-btn{
+    margin-top: 1rem;
+}
+
+#add-category-btn{
+    background: var(--saffron);
+}
+
+.category-item{
+    margin-bottom: 1rem;
+}
+
+.category-item span{
+    color: #fff;
+}
+
+.category-item.active{
+    background: var(--accent);
+    /* border: 2px dashed var(--saffron); */
+    /* border-style: dashed; */
+    color: #fff;
+    border-radius: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .modal-box,
+  #category-picker-modal .modal-content {
+    width: 90%;
+    padding: 1.5rem;
+  }
+}
