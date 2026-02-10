@@ -3,7 +3,6 @@
   display: grid;
   grid-template-columns: 280px 1fr;
   grid-template-rows: 1fr;
-  height: calc(100vh - 60px); /* navbar height */
 }
 
 #sidebar {
@@ -102,3 +101,4 @@ nav{
   }
   
 }
+
